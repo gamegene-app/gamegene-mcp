@@ -1,6 +1,6 @@
 # Design log (repo-local memory)
 
-Lets each consultation build on the last. It lives in the user's repository, in their language, readable by humans. Use it only inside a project; skip it silently otherwise.
+Lets each consultation build on the last. It lives in the user's project, in their language, readable by humans. Use it only inside a project; skip it silently otherwise.
 
 A folder named design-consult under the project's docs folder (or beside an existing design folder; reuse one if found). Every file in it is Markdown:
 
@@ -16,7 +16,7 @@ Read game-profile, decisions and history; search consults and sources for the to
 
 ## At the end
 
-If the design-consult folder (or an existing design folder) is already there, update it without asking and say what you wrote in one line. If there is none, ask once before creating it: say it keeps the game's profile, decisions and sources in their repository so the next consult builds on this one, and that nothing in it is sent anywhere. Create it only after a yes; after a no, skip it for the rest of the conversation.
+If the design-consult folder (or an existing design folder) is already there, update it without asking and say what you wrote in one line. If there is none, ask once before creating it: say it keeps the game's profile, decisions and sources in their project so the next consult builds on this one, and that nothing in it is sent anywhere. Create it only after a yes; after a no, skip it for the rest of the conversation.
 
 **consults (one file per consult)** — the question, mode, related past consults, 結論, 根拠 (one line per precedent with label and link), 次に試すこと (each with the result that would change the decision), 残った穴. Only what a future consult needs.
 
@@ -31,7 +31,7 @@ Status: `proposed` → `adopted` / `rejected` / `testing`. Change it only when t
 **sources** — sources you actually read, so they aren't searched again.
 
 ```
-| URL | 作品・話題 | 1行メモ | ラベル | GameGeneへ送信 |
+| 出典のリンク | 作品・話題 | 1行メモ | ラベル | GameGeneへ送信 |
 ```
 
 **game-profile** — create in the first consult, refine as constraints appear; mark inferences (推測).
