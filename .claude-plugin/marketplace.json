@@ -1,8 +1,7 @@
 {
   "name": "gamegene",
   "owner": {
-    "name": "GameGene",
-    "url": "https://gamegene.app"
+    "name": "GameGene"
   },
   "metadata": {
     "description": "Game design consultation backed by sourced precedents: what developers of shipped games chose, why, and what they gave up."

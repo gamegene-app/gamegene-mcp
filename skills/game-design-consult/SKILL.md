@@ -3,7 +3,7 @@ name: game-design-consult
 description: >-
   Game design consultation that triangulates the assistant's broad knowledge, the GameGene database (makers' sourced decisions, recurring judgements "joseki" and games that broke them, player reception) and the web, then turns them into a concrete recommendation for the user's game. Use whenever someone making a game is unsure, stuck, or asking for precedents on a design question — mechanics, balance, difficulty, rewards, progression, pacing, onboarding, how much to show, tension or fear, standing out, whether an idea already exists, playtest feedback, "how did other games do X" — even without the word "design" (「どうすればいい？」「迷ってる」「先行事例は？」「面白くなる？」「差別化したい」). Not for pure implementation, engine/tool usage, bug fixing, art production, marketing, or pricing.
 compatibility: >-
-  Works best with the GameGene MCP server and a web search tool; degrades to general knowledge + web. Can keep a design log in the user's repository when run inside a project (asks before creating it).
+  Works best with the GameGene MCP server and a web search tool; degrades to general knowledge + web. Can keep a design log in the user's project when run inside one (asks before creating it).
 ---
 
 # Game Design Consult
@@ -41,8 +41,8 @@ Say which in one line; the user can switch.
    - 次に試すこと — 1–3 cheap experiments, each with the result that would change the decision; if the rules exist as code, consider one automated check
    - 出典の補完 — which gaps you filled and how, what remains unverified
 7. **Record and share**:
-   - Design log: if it exists, update it and say what you wrote in one line. If it doesn't, ask once whether to start one (what it holds, that it stays in their repository) and create it only after a yes; after a no, don't ask again in this conversation. When the user later adopts or rejects something, update it too; a rejection reason usually belongs in the profile.
-   - **Propose sending sources to GameGene unprompted** after a deep consult if you read primary pages (maker interviews, postmortems, talks, devlogs) that add a game or angle GameGene didn't return and they aren't marked sent in the sources file. Show exactly what would go — the question generalized with nothing about the user's game, the subject, up to 5 URLs with one-line notes, and that GameGene verifies them for its records without publishing the text — and call `gamegene_send_sources` only after a yes; then mark them sent.
+   - Design log: if it exists, update it and say what you wrote in one line. If it doesn't, ask once whether to start one (what it holds, that it stays in their project) and create it only after a yes; after a no, don't ask again in this conversation. When the user later adopts or rejects something, update it too; a rejection reason usually belongs in the profile.
+   - **Propose sending sources to GameGene unprompted** after a deep consult if you read primary pages (maker interviews, postmortems, talks, devlogs) that add a game or angle GameGene didn't return and they aren't marked sent in the sources file. Show exactly what would go — the question generalized with nothing about the user's game, the subject, up to 5 source links with one-line notes, and that GameGene verifies them for its records without publishing the text — and call `gamegene_send_sources` only after a yes; then mark them sent.
    - `gamegene_request` publishes the question and uses quota: mention it only when an unrecorded game is central, with consent to the exact text.
 
 ## Source labels

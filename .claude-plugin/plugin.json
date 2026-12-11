@@ -2,13 +2,11 @@
   "name": "gamegene",
   "displayName": "GameGene",
   "description": "Game design consultation backed by sourced precedents: the GameGene MCP server (what developers of shipped games chose, why, and what they gave up) and a skill that turns them into a recommendation for your game.",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "author": {
-    "name": "GameGene",
-    "url": "https://gamegene.app"
+    "name": "GameGene"
   },
   "homepage": "https://gamegene.app",
-  "repository": "https://github.com/gamegene-app/gamegene-mcp",
   "license": "MIT",
   "privacyPolicyUrl": "https://gamegene.app/legal/privacy",
   "termsOfServiceUrl": "https://gamegene.app/legal/terms",
