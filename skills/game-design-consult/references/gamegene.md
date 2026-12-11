@@ -1,6 +1,6 @@
 # Using GameGene
 
-Tool names may carry a server prefix; match on the suffix. If deferred, load them in one ToolSearch call. If no GameGene tool exists, say in one line that the GameGene MCP server is not connected (https://gamegene.app/mcp) and go on with general knowledge and the web.
+Tool names may carry a server prefix; match on the suffix. If the client lists them without loading them yet, load them all in one tool search. If no GameGene tool exists, say in one line that the GameGene MCP server is not connected (connection steps are on the GameGene site) and go on with general knowledge and the web.
 
 ## Record types
 
@@ -20,7 +20,7 @@ Tool names may carry a server prefix; match on the suffix. If deferred, load the
 
 ## Citation rules
 
-- Makers' own words **only** when `source.type` is interview or talk **and** `directness` is direct; otherwise GameGene's reading.
+- Makers' own words **only** when the source type is interview or talk **and** its directness is direct; otherwise GameGene's reading.
 - Draft/researching, or `opposingSources > 0`: say unconfirmed / disputed. `ai_generated` alone is not a warning.
-- `source.author` is who wrote the source, not necessarily the person in the claim.
-- For an English page, insert `/en` right after the domain.
+- The source's author is who wrote the source, not necessarily the person in the claim.
+- GameGene pages have English versions: put the path segment `en` first in the page path.
