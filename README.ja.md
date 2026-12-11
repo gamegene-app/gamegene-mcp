@@ -2,10 +2,6 @@
 
 [English](README.md) | **日本語**
 
-[![Connect the GameGene MCP](https://img.shields.io/badge/MCP-connect%20GameGene-6e56cf)](https://gamegene.app/mcp)
-[![mcptry](https://mcptry.com/badge/app.gamegene/gamegene)](https://mcptry.com/servers/app.gamegene/gamegene)
-[![GameGene MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/app.gamegene/gamegene/badges/score.svg)](https://glama.ai/mcp/connectors/app.gamegene/gamegene)
-
 **同じ設計の判断に先に当たった作り手が、何を選び何を捨てたかを、出典つきで AI から引けます。**
 
 [GameGene](https://gamegene.app) は、ゲームの設計の系譜を記録するサイトです。どの作品がどんな判断に当たり、作り手が何を選び、なぜそうし、何を捨てたかを、講演・インタビュー・ポストモーテムの出典つきで記録しています。GameGene の MCP サーバーをつなぐと、Claude・ChatGPT・Claude Code・Codex・VS Code などの MCP クライアントから、作業の途中でこの記録を読めます。
@@ -16,13 +12,7 @@
 
 このリポジトリは Claude のプラグインでもあります。MCP サーバーと、スキル **game-design-consult** を一緒に入れます。スキルは、AI がいつ GameGene を引くか、引いた記録をどう使うかを決めます。GameGene の出典つきの記録・一般の知識・Web を突き合わせ、どこが作り手本人の言葉かを分けて示し、あなたのゲームへの提案と小さく試せることで締めます。プロジェクトの中では、設計の記録をリポジトリに短く残せます (作る前に訊きます)。
 
-Claude Code:
-
-```
-/plugin install gamegene --marketplace gamegene-app/gamegene-mcp
-```
-
-古い版では `/plugin marketplace add gamegene-app/gamegene-mcp` の後に `/plugin install gamegene@gamegene`。最初に `/mcp` を開いて GameGene にサインインします。
+Claude のプラグインの一覧から入れられます。Claude Code では、このリポジトリ (gamegene-app/gamegene-mcp) をプラグインのマーケットプレイスとして足し、**gamegene** を選ぶこともできます。最初にサーバーを使うとき、GameGene に一度サインインします。
 
 ## つなぎ方
 
@@ -32,15 +22,13 @@ Claude Code:
 https://gamegene.app/api/mcp
 ```
 
-要るのは GameGene のアカウント (無料) だけです。つなぐときに一度だけ、OAuth でサインインします。
+使うのは無料です。最初につなぐときに一度だけ、GameGene にサインインします。
 
 | クライアント | 手順 |
 |---|---|
 | Claude | コネクタの «探索» で **GameGene** を検索して接続。見つからなければ、上の URL でカスタムコネクタを追加 |
 | ChatGPT | アプリの一覧へは申請中。いまは開発者モードを有効にして、上の URL でコネクタを作成 |
-| Claude Code | `claude mcp add --transport http gamegene https://gamegene.app/api/mcp` の後、`/mcp` を開いてサインイン |
-| Codex CLI (0.166 以降) | `codex mcp add gamegene --url https://gamegene.app/api/mcp` |
-| VS Code | コマンドパレット → **MCP: Add Server** → HTTP → 上の URL |
+| Claude Code・Codex CLI・VS Code | 上の URL で HTTP の MCP サーバーを足す |
 
 画面つきの手順は **[gamegene.app/mcp](https://gamegene.app/mcp)** にあります。
 
@@ -91,7 +79,7 @@ AI には、使った記録の出典と GameGene のページを添えて答え�
 ## データの扱い
 
 - AI アプリに送った質問や会話は、GameGene には届きません。届くのは AI が呼んだツールの引数だけです。
-- 上限・不具合の調査・サービスの改善のために、呼び出しごとにツール名・引数・アカウント・接続したアプリ・日時を記録し、180日で消します。返した中身は記録しません。
+- 上限・不具合の調査・サービスの改善のために、呼び出しごとにツール名・引数・呼んだ人・接続したアプリ・日時を記録し、180日で消します。返した中身は記録しません。
 - 詳しくは [gamegene.app/mcp](https://gamegene.app/mcp#data) と [プライバシーポリシー](https://gamegene.app/legal/privacy)
 
 ## 関連
