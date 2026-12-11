@@ -4,7 +4,7 @@
 
 **Ask your AI how other developers made the same design call, and get their own words with a source.**
 
-[GameGene](https://gamegene.app) records game design history: which games faced a design call, what their developers chose, why, and what they gave up, each traced to a talk, interview or postmortem. The GameGene MCP server lets Claude, ChatGPT, Claude Code, Codex, VS Code and other MCP clients read those records while you work.
+[GameGene](https://gamegene.app) records game design history: which games faced a design call, what their developers chose, why, and what they gave up, each traced to a talk, interview or postmortem. The GameGene MCP server lets Claude, ChatGPT and other MCP clients read those records while you work.
 
 This repository is the public front door for the server: what it does, how to connect, and where to report problems. The server itself is hosted by GameGene; its source is not in this repository.
 
@@ -12,7 +12,7 @@ This repository is the public front door for the server: what it does, how to co
 
 This repository is also a Claude plugin. It bundles the MCP server with **game-design-consult**, a skill that tells the AI when to reach for GameGene and how to use what comes back: it cross-checks GameGene's sourced records with general knowledge and the web, labels which parts are the developers' own words, and ends with a recommendation and cheap experiments for your game. In a project it can keep a short design log in your repository (it asks before creating one).
 
-Get it from Claude's plugin directory. In Claude Code you can also add this repository (gamegene-app/gamegene-mcp) as a plugin marketplace and pick **gamegene** from it. Sign in to GameGene once the first time the server is used.
+Get it from Claude's plugin directory.
 
 ## Connect
 
@@ -22,15 +22,9 @@ Server URL:
 https://gamegene.app/api/mcp
 ```
 
-Using it is free. You sign in to GameGene once, the first time you connect.
+Using it is free. In Claude, search for **GameGene** in the connector directory. In other apps, add the URL above as a connector.
 
-| Client | How |
-|---|---|
-| Claude | Search for **GameGene** in the connector directory and connect, or add a custom connector with the URL above |
-| ChatGPT | Under review for the app directory. For now, turn on developer mode and create a connector with the URL above |
-| Claude Code, Codex CLI, VS Code | Add an HTTP MCP server with the URL above |
-
-Step-by-step instructions with screenshots: **[gamegene.app/mcp](https://gamegene.app/mcp)**
+Instructions for each app, with screenshots: **[gamegene.app/mcp](https://gamegene.app/mcp)**
 
 ## What you can ask
 

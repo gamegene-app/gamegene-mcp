@@ -26,10 +26,10 @@ Say which in one line; the user can switch.
 
 ## Workflow
 
-0. **Read the design log** (a design-consult folder under the project's docs; see [the design log reference](references/design-log.md)) if inside a project. Build on past evidence, flag conflicts with adopted decisions, and ask how `proposed`/`testing` ones turned out.
+0. **Read the design log** (a design-consult folder under the project's docs; see design-log in this skill's references folder) if inside a project. Build on past evidence, flag conflicts with adopted decisions, and ask how `proposed`/`testing` ones turned out.
 1. **Frame the question**: the decision, the target experience, the constraints. Ask only if the answer would flip the recommendation; otherwise state assumptions. If the input is a playtest feeling, treat it as a symptom: locate where it happened and what the player believed (read the code rather than ask), state the assumed cause, and put a short 診断 before the conclusion.
 2. **Map the space** from general knowledge: solution families, and the games closest to the user's scale — those are what GameGene most likely lacks.
-3. **Gather** (parallel calls). GameGene per [the GameGene reference](references/gamegene.md) (if it has nothing on the core topic, say so in one line); web for missing games and to verify intent, preferring primary sources.
+3. **Gather** (parallel calls). GameGene per gamegene in this skill's references folder (if it has nothing on the core topic, say so in one line); web for missing games and to verify intent, preferring primary sources.
 4. **Close the gaps**: for each gap that matters to this decision, fill from general knowledge (labeled) and try at least one targeted web search. Note lateral concerns (privacy, accessibility, warnings) only if real.
 5. **Analyze**: patterns, trade-offs, intent vs reception, fit to the user's scale. Then check every recommendation *and experiment* against the game's pillars and 「やらないこと」: drop what breaks them, or name the conflict.
 6. **Respond** in the user's language, recommendation first:
