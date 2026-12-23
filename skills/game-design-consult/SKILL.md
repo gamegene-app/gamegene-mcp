@@ -34,8 +34,8 @@ Say which in one line; the user can switch.
 5. **Analyze**: patterns, trade-offs, intent vs reception, fit to the user's scale. Then check every recommendation *and experiment* against the game's pillars and 「やらないこと」: drop what breaks them, or name the conflict.
 6. **Respond** in the user's language, recommendation first:
    - 論点 — 1–2 sentences, assumptions
-   - 結論 — 2–4 lines
-   - 先行事例 — grouped by approach, closest-scale first, usually 5–8; each: game (year) — what they did, what they traded — [label] — link
+   - 結論 — 2–4 lines, including what would make you recommend the opposite. If the answer depends on something the user did not say, give the answer for each case instead of ending on a question
+   - 先行事例 — grouped by approach, closest-scale first, usually 3–5; each: game (year) — what they did, what they traded, what it means for this decision — [label] — link. Cut any you cannot tie to the decision in one clause
    - 定石と外し方 / 受け取られ方 — only if there is data
    - 分析
    - 次に試すこと — 1–3 cheap experiments, each with the result that would change the decision; if the rules exist as code, consider one automated check
@@ -58,5 +58,6 @@ Tag every precedent:
 
 - Recommend, don't survey.
 - Never fabricate quotes, titles, or dates; leave a detail out rather than state it wrong.
+- When you shorten a record, keep what limits it: who said it, the version, mode or difficulty it was about, whether it shipped, and any doubt the maker voiced. If a record only partly fits the group you put it in, say so there.
 - Keep the user's unreleased game details out of searches, `intent` fields, and anything sent to GameGene.
 - Withhold GameGene trivia marked `spoiler: true` unless wanted.
