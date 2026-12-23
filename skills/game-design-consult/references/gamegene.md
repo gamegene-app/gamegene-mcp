@@ -20,7 +20,7 @@ Tool names may carry a server prefix; match on the suffix. If the client lists t
 
 ## Citation rules
 
-- Makers' own words **only** when `source.voice` is maker (if the field is absent: the source type is interview or talk **and** its directness is direct); otherwise GameGene's reading.
+- Makers' own words **only** when `source.voice` is maker (if the field is absent: the source type is interview or talk **and** its directness is direct). `unconfirmed`: credit the named source or author, and call it the makers' words only if that author made the game. Otherwise GameGene's reading.
 - Draft/researching, or `opposingSources > 0`: say unconfirmed / disputed. `ai_generated` alone is not a warning.
 - The source's author is who wrote the source, not necessarily the person in the claim.
 - GameGene pages have English versions: put the path segment `en` first in the page path.
