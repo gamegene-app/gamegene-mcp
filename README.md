@@ -1,6 +1,6 @@
 # GameGene MCP
 
-**English** | [日本語](#gamegene-mcp-日本語)
+**English** | [日本語](#japanese)
 
 **Ask your AI how other developers made the same design call, and get their own words with a source.**
 
@@ -16,15 +16,7 @@ Get it from Claude's plugin directory.
 
 ## Connect
 
-Server address:
-
-```
-https://gamegene.app/api/mcp
-```
-
-Using it is free. In Claude, search for **GameGene** in the connector directory. In other apps, add the address above as a connector.
-
-Instructions for each app, with screenshots: **[gamegene.app/mcp](https://gamegene.app/mcp)**
+Using it is free. In Claude, search for **GameGene** in the connector directory. In other apps, copy the server address from the **[setup page](https://gamegene.app/mcp)** and add it as a connector. The page also has instructions for each app, with screenshots.
 
 ## What you can ask
 
@@ -46,7 +38,7 @@ The AI picks the tools on its own. The main ones:
 | `gamegene_joseki` | Heuristics: design judgments that recur across games, with where they came from |
 | `gamegene_person` | One creator: the games they worked on and what they said |
 
-The full, current list is on [gamegene.app/mcp](https://gamegene.app/mcp#tools). Two tools send something to GameGene: `gamegene_request` files a research request and `gamegene_send_sources` suggests sources to check. Neither changes the records directly.
+See the [full, current list](https://gamegene.app/mcp#tools). Two tools send something to GameGene: `gamegene_request` files a research request and `gamegene_send_sources` suggests sources to check. Neither changes the records directly.
 
 ## Plans and limits
 
@@ -55,11 +47,11 @@ The full, current list is on [gamegene.app/mcp](https://gamegene.app/mcp#tools).
 | Free | 200 | 10 questions | 20 |
 | Supporter | 1,000 | 60 questions | 30 |
 
-The daily limit resets at midnight Japan time. Current figures are on [gamegene.app/mcp](https://gamegene.app/mcp#limits).
+The daily limit resets at midnight Japan time. See the [current figures](https://gamegene.app/mcp#limits).
 
 ## When something is missing
 
-If GameGene has no record of a game or a design question you need, **send a research request on GameGene**: [gamegene.app/feedback](https://gamegene.app/feedback?panel=submit). It goes straight into the research queue, and you are told when the result is in. Searches that find nothing are also logged and feed the daily research.
+If GameGene has no record of a game or a design question you need, **[send a research request on GameGene](https://gamegene.app/feedback?panel=submit)**. It goes straight into the research queue, and you are told when the result is in. Searches that find nothing are also logged and feed the daily research.
 
 Please do not file missing records as issues here; the research request is faster.
 
@@ -74,7 +66,7 @@ Use the issues here for:
 
 - Your questions and conversations with your AI app never reach GameGene. Only the arguments of the tools the AI calls do.
 - Each call is logged (tool name, arguments, who called, connected app, time) for limits, troubleshooting and improving the service, and deleted after 180 days. The content returned is not logged.
-- Details: [gamegene.app/mcp](https://gamegene.app/mcp#data), [Privacy policy](https://gamegene.app/legal/privacy)
+- Details: [how GameGene handles your data](https://gamegene.app/mcp#data), [Privacy policy](https://gamegene.app/legal/privacy)
 
 ## Related
 
@@ -82,7 +74,7 @@ Use the issues here for:
 
 ---
 
-# GameGene MCP (日本語)
+# Japanese
 
 [English](#gamegene-mcp) | **日本語**
 
@@ -100,15 +92,7 @@ Claude のプラグインの一覧から入れられます。
 
 ## つなぎ方
 
-接続先:
-
-```
-https://gamegene.app/api/mcp
-```
-
-使うのは無料です。Claude ではコネクタの «探索» で **GameGene** を検索します。ほかのアプリでは、上の接続先をコネクタとして足します。
-
-アプリごとの画面つきの手順は **[gamegene.app/mcp](https://gamegene.app/mcp)** にあります。
+使うのは無料です。Claude ではコネクタの «探索» で **GameGene** を検索します。ほかのアプリでは、**[つなぎ方のページ](https://gamegene.app/mcp)** にある接続先を写して、コネクタとして足します。アプリごとの画面つきの手順も、同じページにあります。
 
 ## こんなことを訊けます
 
@@ -130,7 +114,7 @@ AI には、使った記録の出典と GameGene のページを添えて答え�
 | `gamegene_joseki` | 定石 (作品をまたいで繰り返し現れる設計の判断) と、その出所 |
 | `gamegene_person` | 人物1人: 関わった作品と発言 |
 
-いまの全部の一覧は [gamegene.app/mcp](https://gamegene.app/mcp#tools) にあります。GameGene へ何かを送るツールは2つです。`gamegene_request` は調査の依頼を出し、`gamegene_send_sources` は確かめてほしい出典を送ります。どちらも記録を直接は書き換えません。
+いまの全部の一覧は [ツールの一覧](https://gamegene.app/mcp#tools) にあります。GameGene へ何かを送るツールは2つです。`gamegene_request` は調査の依頼を出し、`gamegene_send_sources` は確かめてほしい出典を送ります。どちらも記録を直接は書き換えません。
 
 ## プランと回数
 
@@ -139,11 +123,11 @@ AI には、使った記録の出典と GameGene のページを添えて答え�
 | Free | 200 | 10問ほど | 20 |
 | Supporter | 1,000 | 60問ほど | 30 |
 
-1日の上限は日本時間の0時に戻ります。最新の数は [gamegene.app/mcp](https://gamegene.app/mcp#limits) にあります。
+1日の上限は日本時間の0時に戻ります。最新の数は [プランと回数のページ](https://gamegene.app/mcp#limits) にあります。
 
 ## 記録が無かったとき
 
-欲しい作品や設計の問いの記録が無ければ、**GameGene の調査依頼** を出してください: [gamegene.app/feedback](https://gamegene.app/feedback?panel=submit)。そのまま調査の列に入り、結果が出たら知らせます。検索で見つからなかったことも記録に残り、毎日の調査の材料になります。
+欲しい作品や設計の問いの記録が無ければ、**[GameGene の調査依頼](https://gamegene.app/feedback?panel=submit)** を出してください。そのまま調査の列に入り、結果が出たら知らせます。検索で見つからなかったことも記録に残り、毎日の調査の材料になります。
 
 記録の不足は、この repo の issue ではなく調査依頼へお願いします。そのほうが早く対応できます。
 
@@ -158,7 +142,7 @@ AI には、使った記録の出典と GameGene のページを添えて答え�
 
 - AI アプリに送った質問や会話は、GameGene には届きません。届くのは AI が呼んだツールの引数だけです。
 - 上限・不具合の調査・サービスの改善のために、呼び出しごとにツール名・引数・呼んだ人・接続したアプリ・日時を記録し、180日で消します。返した中身は記録しません。
-- 詳しくは [gamegene.app/mcp](https://gamegene.app/mcp#data) と [プライバシーポリシー](https://gamegene.app/legal/privacy)
+- 詳しくは [データの扱いのページ](https://gamegene.app/mcp#data) と [プライバシーポリシー](https://gamegene.app/legal/privacy)
 
 ## 関連
 
