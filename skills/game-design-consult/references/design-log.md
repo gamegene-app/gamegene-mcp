@@ -20,29 +20,19 @@ If the design-consult folder (or an existing design folder) is already there, up
 
 **consults (one file per consult)** — the question, mode, related past consults, 結論, 根拠 (one line per precedent with label and link), 次に試すこと (each with the result that would change the decision), 残った穴. Only what a future consult needs.
 
-**decisions** — append; never rewrite past rows except status and outcome.
-
-```
-| 日付 | 判断 | 状態 | 結果・メモ | 相談 |
-```
+**decisions** — append; never rewrite past rows except status and outcome. A table with these columns, in this order: 日付, 判断, 状態, 結果・メモ, 相談.
 
 Status: `proposed` → `adopted` / `rejected` / `testing`. Change it only when the user decides or reports a result (if implemented in the same session, `testing`, with any measured before → after). Record outcomes with dates; if the user's words are ambiguous, say how you read them.
 
-**sources** — sources you actually read, so they aren't searched again.
+**sources** — sources you actually read, so they aren't searched again. A table with these columns, in this order: 出典のリンク, 作品・話題, 1行メモ, ラベル, GameGeneへ送信.
 
-```
-| 出典のリンク | 作品・話題 | 1行メモ | ラベル | GameGeneへ送信 |
-```
+**game-profile** — create in the first consult, refine as constraints appear; mark inferences (推測). A list with these items:
 
-**game-profile** — create in the first consult, refine as constraints appear; mark inferences (推測).
-
-```
 - ジャンル・形式:
 - 規模（人数・期間・プレイ時間）:
 - 狙う体験（ピラー）:
 - 制約・やらないこと（推奨や実験がこれに反したら外す。退けた案の理由もここに足す）:
 - 参考にしている作品:
-```
 
 ## Keep it small
 
