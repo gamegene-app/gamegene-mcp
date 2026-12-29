@@ -7,10 +7,18 @@ Tool names may carry a server prefix; match on the suffix. If the client lists t
 - **claims (工夫)** — one game's decision: what the makers did, why, what they rejected, where it came from.
 - **genes** — a mechanic traced across games.
 - **joseki (定石)** — a recurring judgement with its cases. Case `relation`: `names` (maker named it), `same_judgment` (GameGene's reading — say so), `departure` (deliberately broke it).
-- **struggles** — recorded design problems, each with answers from several games. Best hit when the user describes a symptom.
+- **struggles** — recorded design problems, each with answers from several games. Useful when comparing known responses to a symptom.
 - **reception** (on claims) — how players received the decision (landed / split / unintended). `assessmentJa` is GameGene's reading; voices don't indicate how many felt so.
 
-## Calls
+## Finding a different angle
+
+- When a designer wants a fresh approach, cannot name a reference, or has tried the obvious fixes, start with `gamegene_discover` if available. For a named game's history use `gamegene_search`. To compare known responses to a specific symptom use `gamegene_struggles`. Choose the route that fits the question.
+- Generalize locally. For example, “after automation the player only watches” becomes `query` 自動化すると眺めるだけになる and `preserve` 自動化を保つ. Include a generic domain term in `keywords` when useful. Put only common names of tried mechanics in `alreadyConsidered`. Ask what players do and what should stay if that is unclear. Never send private project names, code, logs or raw playtest quotes. Respect local-only requests across every tool and web search.
+- Pick one or two relevant examples. Cite `pageUrl` and `sources`, explain the shared player decision, then propose a small change and an observable test. The transfer is a hypothesis. Similarity alone establishes neither influence nor a maker quote. Check `hasCounterEvidence`, constraints and previous attempts locally.
+- Only when a comparison would help, call `gamegene_explore` with a single example’s `key`, one of its `via[].id` values as `patternId`, and a compatible `direction`. Use `alternative` for another answer to a problem (S) or a similar judgment (J), `contrast` for a departure versus following a convention (J), and `mechanism` for another use of a mechanic (G). A departure need not have failed. Use `next[].arguments` only for a further comparison the question needs. Stop when answered.
+- If a tool is absent, no example fits, or the example lacks a suitable path, use available problem or joseki records when useful. Never guess IDs or automatically submit a research request. Ordinary search can retain terms and intent. Never copy the original brief there.
+
+## Other lookups
 
 1. `gamegene_search` with a design word (Japanese works best) and a short, generic `intent`. Narrow with `types`.
 2. `gamegene_struggles` for a symptom; if nothing matches, search the underlying design word and joseki.

@@ -20,6 +20,9 @@ Using it is free. In Claude, search for **GameGene** in the connector directory.
 
 ## What you can ask
 
+- "After I automate my factory I have nothing left to decide. What could I borrow from another genre without bringing back manual work?"
+- "That example is interesting. How did another game solve the same problem?"
+
 - "I'm designing a roguelike. What precedents are there for making losses feel fair, and what did the designers intend?"
 - "Where did showing the enemy's next move come from, and why did designers adopt it?"
 - "Is my idea new, or has someone already shipped it? Show me the closest games with sources."
@@ -32,6 +35,8 @@ The AI picks the tools on its own. The main ones:
 
 | Tool | What it returns |
 |---|---|
+| `gamegene_discover` | Sourced examples across genres, starting with a design problem |
+| `gamegene_explore` | Other solutions, contrasting judgments or uses of the same mechanic |
 | `gamegene_search` | Games, Genes, creators, design moves, trivia and heuristics matching a word |
 | `gamegene_game` | Everything about one game |
 | `gamegene_claims` | Design moves (claims) with their evidence |
@@ -65,7 +70,8 @@ Use the issues here for:
 ## Data
 
 - Your questions and conversations with your AI app never reach GameGene. Only the arguments of the tools the AI calls do.
-- Each call is logged (tool name, arguments, who called, connected app, time) for limits, troubleshooting and improving the service, and deleted after 180 days. The content returned is not logged.
+- For limits, troubleshooting and service improvements, we log the tool, account, app, time and, for some tools, arguments. We delete call logs after 180 days. The content returned is not logged.
+- For Discover and Explore, GameGene receives the arguments but omits them and returned record IDs from call logs. Use general design terms. Tool availability varies by app.
 - Details: [how GameGene handles your data](https://gamegene.app/mcp#data), [Privacy policy](https://gamegene.app/legal/privacy)
 
 ## Related
@@ -96,6 +102,9 @@ Claude のプラグインの一覧から入れられます。
 
 ## こんなことを訊けます
 
+- 「工場を自動化したら眺めるだけになった。手作業に戻さず、別のジャンルからヒントを探して」
+- 「その例が気になる。同じ悩みを別の作品ではどう解いた？」
+
 - «ローグライクを作っている。負けを理不尽に感じさせない作り方の先例を、作り手の狙いと一緒に挙げて»
 - «敵の次の行動を見せる仕組みはどこから来た？採り入れた作品と、その狙いは»
 - «この案はもう誰かが出している？近い作品を出典つきで»
@@ -108,6 +117,8 @@ AI には、使った記録の出典と GameGene のページを添えて答え�
 
 | ツール | 返すもの |
 |---|---|
+| `gamegene_discover` | 設計の悩みからジャンルを越えて探した、出典のある工夫 |
+| `gamegene_explore` | 同じ悩みへの別解、定石を外した例、同じ仕組みを使った他の作品 |
 | `gamegene_search` | 語に当たる作品・Gene・人物・工夫・トリビア・定石 |
 | `gamegene_game` | 作品1本の全体 |
 | `gamegene_claims` | 工夫 (主張) と、その根拠 |
@@ -141,7 +152,8 @@ AI には、使った記録の出典と GameGene のページを添えて答え�
 ## データの扱い
 
 - AI アプリに送った質問や会話は、GameGene には届きません。届くのは AI が呼んだツールの引数だけです。
-- 上限・不具合の調査・サービスの改善のために、呼び出しごとにツール名・引数・呼んだ人・接続したアプリ・日時を記録し、180日で消します。返した中身は記録しません。
+- 上限・不具合の調査・サービスの改善のために、呼び出しごとにツール名・呼んだ人・接続したアプリ・日時と、一部のツールでは引数を記録し、180日で消します。返した中身は記録しません。
+- Discover と Explore は、引数を処理のために受け取りますが、引数と返した候補の識別子を呼び出し記録に残しません。相談は一般的な言葉に置き換えてください。使えるツールはアプリによって異なります。
 - 詳しくは [データの扱いのページ](https://gamegene.app/mcp#data) と [プライバシーポリシー](https://gamegene.app/legal/privacy)
 
 ## 関連
