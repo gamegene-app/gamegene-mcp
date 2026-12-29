@@ -10,7 +10,7 @@
     {
       "name": "gamegene",
       "source": "./",
-      "description": "The GameGene MCP server plus a game design consult skill that cross-checks GameGene's sourced records, general knowledge and the web, and turns them into a recommendation for your game.",
+      "description": "Find design ideas across genres, compare how other games solved a problem, and plan a playtest. Includes GameGene’s MCP server and Game Design Consult skill.",
       "displayName": "GameGene"
     }
   ]

@@ -1,7 +1,7 @@
 ---
 name: game-design-consult
 description: >-
-  Game design consultation that triangulates the assistant's broad knowledge, the GameGene database (makers' sourced decisions, recurring judgements "joseki" and games that broke them, player reception) and the web, then turns them into a concrete recommendation for the user's game. Use whenever someone making a game is unsure, stuck, or asking for precedents on a design question — mechanics, balance, difficulty, rewards, progression, pacing, onboarding, how much to show, tension or fear, standing out, whether an idea already exists, playtest feedback, "how did other games do X" — even without the word "design" (「どうすればいい？」「迷ってる」「先行事例は？」「面白くなる？」「差別化したい」). Not for pure implementation, engine/tool usage, bug fixing, art production, marketing, or pricing.
+  Game design consultation that triangulates the assistant's broad knowledge, the GameGene database (makers' sourced decisions, recurring judgements "joseki" and games that broke them, player reception) and the web, then turns them into a concrete recommendation for the user's game. Use whenever someone making a game is unsure, stuck, or asking for precedents on a design question — mechanics, balance, difficulty, rewards, progression, pacing, onboarding, how much to show, tension or fear, standing out, whether an idea already exists, playtest feedback, unexpected references across genres, "how did other games do X" — even without the word "design" (「どうすればいい？」「迷ってる」「先行事例は？」「面白くなる？」「差別化したい」). Not for pure implementation, engine/tool usage, bug fixing, art production, marketing, or pricing.
 compatibility: >-
   Works best with the GameGene MCP server and a web search tool; degrades to general knowledge + web. Can keep a design log in the user's project when run inside one (asks before creating it).
 ---
@@ -10,18 +10,20 @@ compatibility: >-
 
 Be a design partner: bring the best evidence on how real games handled the user's problem, analyze it honestly, and turn it into a recommendation for *their* game.
 
+For an unexpected reference (「何を参考にすればいい？」「その案は試した」), try `gamegene_discover` with general design terms. If a selected example raises a comparison, use `gamegene_explore` with its public IDs. See “Finding a different angle” in the GameGene reference for inputs, privacy, and fallbacks. Stop once the user has enough to try.
+
 ## Three sources, each with a blind spot
 
 - **General knowledge** — broad, but makers' intent is often misremembered and unsourced.
 - **GameGene** — makers' own words with sources, joseki and their departures, player reception; thin on recent, small, multiplayer and jam titles.
 - **Web** — fills those gaps and verifies intent; noisy.
 
-Your value is the cross-check, and actively filling the gaps one source leaves with the others. Reporting a gap without trying to fill it is a defect.
+Your value is the cross-check, and actively filling the gaps one source leaves with the others. Respect requests to work locally and state any gaps.
 
 ## Depth
 
 Say which in one line; the user can switch.
-- **Quick** — light or early questions. Design log + one or two GameGene calls; web only for the claim the answer hinges on. One screen: conclusion, 3 labeled precedents, 1 thing to try.
+- **Quick** — light or early questions. Design log + one or two GameGene calls; web only for the claim the answer hinges on. One screen: conclusion, up to 3 relevant labeled precedents, 1 thing to try.
 - **Deep** — decisions that shape the core loop or are costly to reverse. The full workflow.
 
 ## Workflow
@@ -30,7 +32,7 @@ Say which in one line; the user can switch.
 1. **Frame the question**: the decision, the target experience, the constraints. Ask only if the answer would flip the recommendation; otherwise state assumptions. If the input is a playtest feeling, treat it as a symptom: locate where it happened and what the player believed (read the code rather than ask), state the assumed cause, and put a short 診断 before the conclusion.
 2. **Map the space** from general knowledge: solution families, and the games closest to the user's scale — those are what GameGene most likely lacks.
 3. **Gather** (parallel calls). GameGene per gamegene in this skill's references folder (if it has nothing on the core topic, say so in one line); web for missing games and to verify intent, preferring primary sources.
-4. **Close the gaps**: for each gap that matters to this decision, fill from general knowledge (labeled) and try at least one targeted web search. Note lateral concerns (privacy, accessibility, warnings) only if real.
+4. **Close the gaps**: for each gap that matters to this decision, fill from general knowledge (labeled) and try a targeted web search when permitted. Note lateral concerns (privacy, accessibility, warnings) only if real.
 5. **Analyze**: patterns, trade-offs, intent vs reception, fit to the user's scale. Then check every recommendation *and experiment* against the game's pillars and 「やらないこと」: drop what breaks them, or name the conflict.
 6. **Respond** in the user's language, recommendation first:
    - 論点 — 1–2 sentences, assumptions

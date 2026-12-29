@@ -1,8 +1,8 @@
 {
   "name": "gamegene",
   "displayName": "GameGene",
-  "description": "Game design consultation backed by sourced precedents: the GameGene MCP server (what developers of shipped games chose, why, and what they gave up) and a skill that turns them into a recommendation for your game.",
-  "version": "0.2.8",
+  "description": "Find design ideas across genres, compare how other games solved a problem, and plan a playtest. Includes GameGene’s MCP server and Game Design Consult skill.",
+  "version": "0.2.9",
   "author": {
     "name": "GameGene"
   },
